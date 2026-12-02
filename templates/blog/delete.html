@@ -1,0 +1,16 @@
+
+{% extends 'blog/base.html' %}
+{% block title %}حذف{% endblock %}
+
+{% block content %}
+    <div class="container mt-5 d-flex justify-content-center align-items-center" style="min-height: 80vh;">
+        <div  style="width: 100%; max-width: 500px;">
+            <h2 style="color: red;" class="text-center">حذف کردن مقاله</h2>
+            <form class="card align-items-center bg-dark text-light p-4" action="" method="POST">
+                {% csrf_token %}
+                {{ form.as_p }}
+                <button type="submit" class="btn btn-danger   mt-3">حذف</button>
+            </form>
+        </div>
+    </div>
+{% endblock %}

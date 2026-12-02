@@ -1,0 +1,17 @@
+{% extends 'blog/base.html' %}
+
+{% block content %}
+    <div class="container mt-5 d-flex justify-content-center align-items-center" style="min-height: 80vh;">
+        <div style="width: 100%; max-width: 500px;">
+            <h2 class="text-center mb-4">ویرایش مقاله</h2>
+
+            <form class="card bg-dark text-light p-4" action="" method="POST">
+                {% csrf_token %}
+                <div class="w-100">
+                    {{ form.as_p }}
+                </div>
+                <button type="submit" class="btn btn-outline-warning mt-3">ویرایش</button>
+            </form>
+        </div>
+    </div>
+{% endblock %}

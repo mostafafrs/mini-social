@@ -1,0 +1,31 @@
+{% extends 'blog/base.html' %}
+{% block style %}
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+<style>
+    .content {
+        text-align: center; 
+        margin: auto; 
+    }
+</style>
+{% endblock %}
+{% block title %}خانه{% endblock %}
+
+{% block content %}
+<div class="container content">
+    <br>
+    {% for item in object_list %}
+        <div class="card mb-3">
+            <div class="card-body">
+                <h2 class="text-center">
+                    <a href="{{ item.get_absolute_url }}">{{ item.title }}</a>
+                  </h2>
+                  
+
+                <h5 class="text-center">{{item.body}}</h5>
+                
+            </div>
+        </div>
+        <hr>
+    {% endfor %}
+</div>
+{% endblock %}

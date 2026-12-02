@@ -1,0 +1,16 @@
+{% extends 'blog/base.html' %}
+
+{% block content %}
+<div class="container mt-5 d-flex justify-content-center align-items-center" style="min-height: 80vh;">
+    <div style="row width: 100%; max-width: 500px;">
+        <h2 class="text-center">Login User</h2>
+        <br>
+        <form class="card align-items bg-secondary bg-gradient text-light  p-4 col-5 col-sm-6 col-md-8 col-lg-12 mx-auto" action="" method="POST">
+            
+            {% csrf_token %}
+            {{ form.as_p}}
+            <button type="submit" class="btn btn-primary mt-3">Register</button>
+        </form>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,16 @@
+
+{% extends 'blog/base.html' %}
+{% block title %}مقاله جدید{% endblock %}
+
+{% block content %}
+    <div class="container mt-5 d-flex justify-content-center align-items-center" style="min-height: 80vh;">
+        <div  style="width: 100%; max-width: 500px;">
+            <h2 class="text-center">اضافه کردن مقاله</h2>
+            <form class="card align-items-center bg-dark text-light p-4" action="" method="POST">
+                {% csrf_token %}
+                {{ form.as_p }}
+                <button type="submit" class="btn btn-primary mt-3">ذخیره</button>
+            </form>
+        </div>
+    </div>
+{% endblock %}
